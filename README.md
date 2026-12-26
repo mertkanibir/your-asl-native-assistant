@@ -22,7 +22,11 @@
 
 **Public release preparation, 9 November 2026:** Cleaned the maintained repository history and local environment artifacts, cleared notebook outputs, and edited this README for public release. The missing runtime assets documented below still prevent a clean-clone launch.
 
-<p align="center"><a href="docs/media/demo-15s.mp4"><strong>Visualize the training data (15 s, MP4)</strong></a><br><em>This animation uses recorded examples from the landmark dataset. It does not run the camera classifier.</em></p>
+## 15-second demo
+
+See how 21 hand landmarks become 42 model inputs. This visualization uses recorded training samples, not live camera predictions.
+
+https://github.com/user-attachments/assets/b29f2831-6443-4ada-bfa6-105f520747f7
 
 ## Semester 3 research poster
 
