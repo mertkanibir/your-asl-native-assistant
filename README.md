@@ -22,6 +22,8 @@
 
 **Public release preparation, 9 November 2026:** Cleaned the maintained repository history and local environment artifacts, cleared notebook outputs, and edited this README for public release. The missing runtime assets documented below still prevent a clean-clone launch.
 
+<p align="center"><a href="docs/media/demo-15s.mp4"><strong>Visualize the training data (15 s, MP4)</strong></a><br><em>This animation uses recorded examples from the landmark dataset. It does not run the camera classifier.</em></p>
+
 ## Semester 3 research poster
 
 [![YANA Semester 3 research poster with the team, methods, demonstration images, results, and references](docs/media/yana-semester-3-poster.png)](docs/media/yana-semester-3-poster.pdf)
